@@ -7,6 +7,7 @@
 > 关联笔记: digblog-20260904-pg-fork-databases-source-analysis.md (四款国产 DB 对比)
 >          taobao-monthly-pg-notes.md (阿里月报 65 篇精华)
 >          quant67-pg-kernel-notes.md (PG 内核基础)
+> 压测调优实测(2026-11): [[00-测试说明]] · [[01-优化建议]]
 
 ================================================================
 一、PolarDB 是什么 — 全景定位

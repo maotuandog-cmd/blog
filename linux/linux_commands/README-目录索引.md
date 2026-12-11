@@ -28,6 +28,9 @@
   xfreerdp 和 kvm 网络.md           xfreerdp 远程桌面 + KVM 跨主机 VM
   kvm/Rocky 10.2 KVM 安装实录.md    无人值守装 Rocky 10.2 (NAT/100G/16G/4C)全过程+踩坑
                                      含 kvm.sh 工作流脚本(克隆/安装/回收虚拟机)
+  kvm/virt-manager 打不开 - conda 抢占 python3 导致 PyGObject 缺失.md
+                                     GUI 程序秒退排查范式：env python3 shebang 被 conda 抢占
+                                     import gi 失败;解法=conda 加 .pth 复用系统 gi
 
 调试器
   gdb 命令.md    GNU Debugger 命令速查 (本批新建,linux_/gdb-* 是详尽版)

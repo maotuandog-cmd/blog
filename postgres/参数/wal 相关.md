@@ -1,3 +1,4 @@
+> PolarDB 实测（wal_sync_method / wal_compression / 归档）：[[01-优化建议]]
 
 ### 1 wallevel
 `wal_level` 控制 WAL 中记录多少信息，直接影响复制和恢复能力。
